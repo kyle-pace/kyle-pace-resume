@@ -74,7 +74,7 @@
 // ---------- summary ----------
 
 #section("Summary")
-Product leader with 5+ years in product management, the last four growing one station's streaming app into an independent multi-tenant SaaS company serving 20+ partners on nine platforms. Leads the full product lifecycle, from strategy and hands-on design to compliance and launch.
+Product leader with 5+ years in product management, the last four growing one station's streaming app into an independent multi-tenant SaaS company serving 20+ partners on eight platforms and the web. Leads the full product lifecycle, from strategy and hands-on design to compliance and launch.
 
 // ---------- experience ----------
 
@@ -82,8 +82,8 @@ Product leader with 5+ years in product management, the last four growing one st
 
 #role("Director of Product", "Local Public TV · Seattle, WA", "Jul 2026 – Present")
 #bullets(
-  [Lead product strategy and roadmap for a white-label streaming platform serving 20+ PBS member stations and 175K+ viewers a year across nine mobile, connected TV and web platforms, plus a station-facing CMS and API.],
-  [Built the company's product function after the spin-off, hiring the first dedicated Product Manager from 350+ applicants and managing a product designer and a partner success manager.],
+  [Lead product strategy and roadmap for a white-label streaming platform serving 20+ PBS member stations and 175K+ viewers a year across eight mobile and connected TV platforms and the web, plus a station-facing CMS and API.],
+  [Built the company's product function after the spin-off: hired its first dedicated Product Manager and moved a product designer and a partner success manager from contractors to full time, for a team of three direct reports.],
   [Took on app design alongside the director role, designing four major 2026 releases across mobile, TV and web with AI-assisted design in Figma, ending with 3.0, the largest redesign in the platform's history, with every screen built to work in any partner station's brand.],
   [Kept every partner station compliant with new state age-verification laws, shipping on deadline with an approach that stores no user age data.],
   [Stood up core operations for the newly independent company: CRM, company website and station help center, plus incident response and compliance programs.],
@@ -91,10 +91,10 @@ Product leader with 5+ years in product management, the last four growing one st
 
 #role("Product Manager, Media and Innovation", "Cascade PBS · Seattle, WA", "Aug 2022 – Jun 2026")
 #bullets(
-  [Grew a single station's streaming app into a multi-tenant SaaS platform powering 100+ station-branded apps on nine platforms, laying the groundwork for its spin-off as Local Public TV.],
+  [Grew a single station's streaming app into a multi-tenant SaaS platform powering 100+ station-branded apps on eight platforms and the web, laying the groundwork for its spin-off as Local Public TV.],
   [Led a cross-functional team of about 20, spanning in-house engineering and two outside development partners, through a full platform rebuild that launched new apps on every major mobile and TV platform.],
   [Launched apps for 12 stations in a single year by building a repeatable onboarding process, support desk and station documentation.],
-  [Owned app store release management and policy compliance across eight stores, resolving Roku certification and Apple review issues to keep launches on schedule.],
+  [Owned app store release management and policy compliance across eight platforms, resolving Roku certification and Apple review issues to keep launches on schedule.],
   [Contributed to station revenue growth, including a 53% increase in contributions through Cascade PBS's apps and an 11.2% free-to-paid conversion rate on WETA+, about three times the national PBS app's rate.],
 )
 
